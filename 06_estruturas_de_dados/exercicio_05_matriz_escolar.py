@@ -10,3 +10,24 @@ Percorra a matriz, calcule a média de cada um e exiba:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+alunos = [
+    ["Carla", 8.0, 9.0],
+    ["Pedro", 7.5, 4.0],
+    ["Isis", 6.0, 10.0]
+]
+for aluno in alunos:
+    nome = aluno[0]
+    nota1 = aluno[1]
+    nota2 = aluno[2]
+
+
+    media =(nota1 + nota2 ) / 2
+    
+    if media >= 6.0:
+        situacao = "Aprovado"
+    else:
+        situacao = "Prova Final"
+    print(f"Aluno: {nome} | Média {media} | Situação {situacao}")        
+
+
+

@@ -9,3 +9,12 @@ exibindo uma mensagem explicativa sobre imutabilidade.
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+cidades = ("Tiangua", "São Benedito")
+
+print(f"tupla original: {cidades}")
+
+try:
+    cidades[1] = "Viçosa do Ceará"
+except TypeError:
+    print("Error: Não é possivel modificar a tupla")
+    print("Tuplas são imutaveis, portanto não há como alteralas")

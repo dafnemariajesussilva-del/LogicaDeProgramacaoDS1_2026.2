@@ -10,3 +10,10 @@ ENUNCIADO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+monitores = ["Ryan Mesquita Dasmaceno"]
+
+monitores.append("Joaquina")
+monitores.append("Kervia")
+
+monitores[0] = "Pedro"
+print(monitores)

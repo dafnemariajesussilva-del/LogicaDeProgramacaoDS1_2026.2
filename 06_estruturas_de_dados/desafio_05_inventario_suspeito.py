@@ -12,3 +12,22 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+frutas = ["bananas", "maça", "laranja", "limão", "caju"]
+
+frutas_unicas = set(frutas)
+
+print("Lista sem elementos repetidos: ")
+print(frutas_unicas)
+
+aluno = {
+    "nome": "Dafne",
+    "idade": 15,
+    "turma": "DS1"
+}
+
+print("\nInfromações dos alunos:", aluno)
+print("Nome:", aluno.get("nome"))
+print("Idade:", aluno.get("idade"))
+print("turma:", aluno.get("turma"))
+
+print("Nota:", aluno.get("nota", "Nota não encontrada"))
